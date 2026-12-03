@@ -28,6 +28,7 @@
 }
 .border {
     border: 1.5px solid transparent;
+       cursor: pointer;
     /* height: 100%; */
 }
 .border:hover {
@@ -46,6 +47,7 @@
 }
 .nav-address{
     width: 113px;
+    height: 50px;
     display: flex;
     align-items: center;
     align-content: center;
@@ -102,16 +104,17 @@
 
 /* * Box4 * */
 .nav-signin {
-    width: 113px;
+    width: 115px;
+    height: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
-    align-content: center;
     flex-wrap: wrap;
 }
 
 /* * Box5 * */
 .nav-return {
+    height: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -120,7 +123,6 @@
 }
 .nav-first{
     font-size: 0.75rem;
-    margin: 4px;
 }
 .nav-second {
     font-size: 0.85rem;
@@ -135,8 +137,61 @@
 }
 .nav-cart {
     font-size: 0.85rem;
+    height: 50px;
     font-weight: 700;
+    padding-right: 5px;
     display: flex;
     justify-content: flex-start;
     align-items: center;
+}
+
+/** PAanel **/
+.panel {
+    height: 40px;
+    color: #ffffff;
+    background-color: #222f3d;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}
+.panel-options {
+    width: 75%;
+    height: 40px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.panel-options a{
+    margin-left: 14px;
+    text-decoration: none;
+    color: white;
+    height: 38px;
+    padding: 10px 2.5px 0px 2.5px;
+}
+a{
+    display: inline;
+    margin-left: 14px;
+    text-decoration: none;
+    color: white;
+}
+
+.panel-options :hover {
+    border: 1.5px solid white;
+}
+.panel-all {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.panel-deals {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 700;
 }
