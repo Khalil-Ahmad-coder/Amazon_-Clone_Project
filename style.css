@@ -195,3 +195,32 @@ a{
     font-size: 0.9rem;
     font-weight: 700;
 }
+
+.hero-image {
+    height: 250px;
+    width: 100vw;
+    background-image: url(hero_image.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+.note-on-hero-image {
+    margin-bottom: 10px;
+    width: 85%;
+    height: 35px;
+    font-size: 14px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+}
+.note-on-hero-image>p {
+    display: inline-block;
+}
+.note-on-hero-image>p>a {
+    color: rgb(50, 50, 172);
+    margin-left: 2px;
+    padding: 0;
+}
